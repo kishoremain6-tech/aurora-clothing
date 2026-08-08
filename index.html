@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA — Contemporary Clothing</title>
+  <meta name="description" content="A modern fashion store demo website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">AURORA<span>.</span></a>
+  <button class="menu" aria-label="Open navigation">☰</button>
+  <nav>
+    <a href="#new">New In</a><a href="#collection">Collection</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="bag" href="#collection">Bag <span>0</span></a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="label">THE AUTUMN EDIT · 2026</p>
+    <h1>Wear your<br><i>own story.</i></h1>
+    <p class="intro">Thoughtful everyday pieces designed with clean lines, quiet confidence and comfort in mind.</p>
+    <a class="button dark" href="#collection">Shop the collection →</a>
+  </div>
+  <div class="hero-image"></div>
+</section>
+
+<section class="marquee"><span>NEW SEASON</span><span>•</span><span>EVERYDAY ESSENTIALS</span><span>•</span><span>MADE TO LAST</span><span>•</span><span>NEW SEASON</span></section>
+
+<section class="section" id="new">
+  <div class="heading"><div><p class="label">JUST DROPPED</p><h2>New in.</h2></div><a href="#collection">View all →</a></div>
+  <div class="products">
+    <article class="product"><div class="product-img p1"><span>NEW</span></div><div class="product-info"><div><h3>Relaxed Linen Shirt</h3><p>Sand · XS–XL</p></div><b>₹1,899</b></div></article>
+    <article class="product"><div class="product-img p2"><span>NEW</span></div><div class="product-info"><div><h3>Everyday Wide Trousers</h3><p>Stone · XS–XL</p></div><b>₹2,299</b></div></article>
+    <article class="product"><div class="product-img p3"><span>NEW</span></div><div class="product-info"><div><h3>Soft Knit Cardigan</h3><p>Oat · XS–XL</p></div><b>₹2,499</b></div></article>
+  </div>
+</section>
+
+<section class="feature" id="collection">
+  <div class="feature-image"></div>
+  <div class="feature-copy"><p class="label">THE AURORA APPROACH</p><h2>Less noise.<br><i>More you.</i></h2><p>We believe good clothing should fit into your life, not the other way around. Our collections are built around versatile silhouettes, comfortable fabrics and pieces you will want to wear again and again.</p><a class="button light" href="#contact">Discover Aurora →</a></div>
+</section>
+
+<section class="section story" id="story">
+  <div class="heading"><div><p class="label">OUR VALUES</p><h2>Designed with intention.</h2></div></div>
+  <div class="values"><div><strong>01</strong><h3>Thoughtful</h3><p>Clean designs without unnecessary details.</p></div><div><strong>02</strong><h3>Comfortable</h3><p>Soft fabrics and easy silhouettes for real days.</p></div><div><strong>03</strong><h3>Timeless</h3><p>Pieces made to stay in your wardrobe longer.</p></div></div>
+</section>
+
+<section class="newsletter" id="contact">
+  <p class="label">STAY IN THE LOOP</p><h2>New pieces, <i>occasionally.</i></h2><p>Get first access to new drops and small stories from Aurora.</p>
+  <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you ✓';"><input type="email" placeholder="Your email address" required><button type="submit">Subscribe</button></form>
+</section>
+</main>
+
+<footer><span>© 2026 AURORA.</span><span>Contemporary clothing, thoughtfully made.</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
